@@ -1,4 +1,4 @@
-# Rate Limiter
+# Rate Limiting Engine
 
 A distributed rate limiter built as Rack middleware in Ruby on Rails, backed by Redis.
 
